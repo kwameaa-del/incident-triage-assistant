@@ -7,8 +7,10 @@ name = "incident-triage-assistant"
 version = "0.1.0"
 description = "An AI assistant that classifies incident severity, recommends an escalation path, and drafts stakeholder communications for operational and security incidents."
 readme = "README.md"
-requires-python = ">=3.11"
-dependencies = []
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6",
+]
 
 [project.optional-dependencies]
 dev = [
