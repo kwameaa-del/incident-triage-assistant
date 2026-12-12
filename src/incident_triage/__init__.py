@@ -4,4 +4,4 @@ Classifies incident severity, recommends an escalation path, and drafts
 stakeholder communications for operational and security incidents.
 """
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"

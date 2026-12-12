@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "incident-triage-assistant"
-version = "0.1.0"
+version = "1.0.0"
 description = "An AI assistant that classifies incident severity, recommends an escalation path, and drafts stakeholder communications for operational and security incidents."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -18,6 +18,9 @@ dependencies = [
 dev = [
     "pytest>=7.0",
 ]
+
+[project.scripts]
+incident-triage = "incident_triage.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/incident_triage"]

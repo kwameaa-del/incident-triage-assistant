@@ -14,4 +14,4 @@ def test_package_importable():
 
 
 def test_package_has_version():
-    assert incident_triage.__version__ == "0.1.0"
+    assert incident_triage.__version__ == "1.0.0"
