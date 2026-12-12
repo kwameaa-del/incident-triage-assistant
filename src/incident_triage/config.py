@@ -59,6 +59,15 @@ class AzureOpenAISettings:
     api_version: str
 
 
+def azure_is_configured() -> bool:
+    """True if every required Azure OpenAI variable is set.
+
+    Used to pick a mode automatically: with no settings the project runs
+    in its rule-based demo mode instead of failing.
+    """
+    return all(os.environ.get(name) for name in REQUIRED_VARS)
+
+
 def get_settings() -> AzureOpenAISettings:
     """Read Azure OpenAI configuration from environment variables.
 

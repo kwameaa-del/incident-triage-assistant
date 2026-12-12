@@ -115,3 +115,12 @@ class TriageResult(BaseModel):
     # field as optional now means this class doesn't need to change
     # shape later — Phase 4 just populates a field that already exists.
     escalation: Optional[EscalationPath] = None
+    # Which kind of incident this is (security, database, network,
+    # end_user, application). Used to pick the escalation team.
+    category: str = "application"
+    # The first few things a responder should look at, in order.
+    first_steps: list[str] = Field(default_factory=list)
+    # A ready-to-send stakeholder update, drafted after escalation.
+    stakeholder_update: Optional[str] = None
+    # "rules" (demo, no keys) or "azure" (Azure OpenAI).
+    mode: str = "rules"

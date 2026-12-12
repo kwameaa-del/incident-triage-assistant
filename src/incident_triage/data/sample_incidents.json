@@ -1,0 +1,87 @@
+[
+  {
+    "id": "INC-1001",
+    "title": "Checkout API returning 500 errors",
+    "description": "Checkout is failing for all customers since 14:02 UTC. No workaround; orders cannot be placed.",
+    "source_system": "monitoring",
+    "timestamp": "2026-09-14T14:05:00Z",
+    "raw_signals": {"error_rate_pct": 97, "customer_facing": true},
+    "expected_severity": "SEV1"
+  },
+  {
+    "id": "INC-1002",
+    "title": "Ransomware note found on a file server",
+    "description": "An admin found a ransom note and encrypted files on a shared file server. Other servers not yet checked.",
+    "source_system": "manual report",
+    "timestamp": "2026-09-14T14:40:00Z",
+    "expected_severity": "SEV1"
+  },
+  {
+    "id": "INC-1003",
+    "title": "Search results slow in one region",
+    "description": "Search latency is up 4x for customers in one region. Requests eventually succeed but many time out on mobile.",
+    "source_system": "monitoring",
+    "timestamp": "2026-09-14T13:10:00Z",
+    "raw_signals": {"p95_latency_ms": 4200, "workaround_available": false},
+    "expected_severity": "SEV2"
+  },
+  {
+    "id": "INC-1004",
+    "title": "Storage bucket with customer exports publicly accessible",
+    "description": "A storage bucket holding customer report exports was found publicly accessible. No sign of access yet; access logs being pulled.",
+    "source_system": "security scanner",
+    "timestamp": "2026-09-14T15:20:00Z",
+    "expected_severity": "SEV2"
+  },
+  {
+    "id": "INC-1005",
+    "title": "Database replication lag on reporting replica",
+    "description": "Replication lag on the reporting database replica is 40 minutes, so dashboards are delayed. Workaround: analysts can query the primary read endpoint.",
+    "source_system": "monitoring",
+    "timestamp": "2026-09-14T11:30:00Z",
+    "raw_signals": {"replication_lag_s": 2400},
+    "expected_severity": "SEV3"
+  },
+  {
+    "id": "INC-1006",
+    "title": "Several users report a suspicious email",
+    "description": "Several users forwarded a suspicious email asking them to re-enter their password. Nobody reports clicking the link.",
+    "source_system": "service desk",
+    "timestamp": "2026-09-14T09:45:00Z",
+    "expected_severity": "SEV3"
+  },
+  {
+    "id": "INC-1007",
+    "title": "VPN connections dropping intermittently",
+    "description": "Some users see VPN drops every few minutes. Reconnecting works, so the workaround is to retry.",
+    "source_system": "service desk",
+    "timestamp": "2026-09-14T10:15:00Z",
+    "raw_signals": {"users_affected": 14},
+    "expected_severity": "SEV3"
+  },
+  {
+    "id": "INC-1008",
+    "title": "Typo on the settings page",
+    "description": "The settings page says 'Notifcations'. Cosmetic only.",
+    "source_system": "ticket queue",
+    "timestamp": "2026-09-13T16:00:00Z",
+    "expected_severity": "SEV4"
+  },
+  {
+    "id": "INC-1009",
+    "title": "One laptop cannot connect to the office printer",
+    "description": "A single user cannot print from their laptop. Everyone else on the floor can print fine.",
+    "source_system": "service desk",
+    "timestamp": "2026-09-14T08:20:00Z",
+    "raw_signals": {"users_affected": 1},
+    "expected_severity": "SEV4"
+  },
+  {
+    "id": "INC-1010",
+    "title": "Login service unavailable",
+    "description": "The login page is unavailable; users cannot log in to the web app or mobile app.",
+    "source_system": "monitoring",
+    "timestamp": "2026-09-14T14:30:00Z",
+    "expected_severity": "SEV1"
+  }
+]
